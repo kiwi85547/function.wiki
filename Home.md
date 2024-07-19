@@ -12,3 +12,8 @@ Welcome to the function wiki!
 ![email_signup](https://github.com/user-attachments/assets/1d5381a1-b0b2-48c3-9a6b-ef34ab5cdd9b)
 ![상품](https://github.com/user-attachments/assets/ec9e263c-5f3d-42df-999f-caaa8866ef97)
 ![게시판](https://github.com/user-attachments/assets/3bef2ab5-4e48-4a6f-a243-87eb1c9795bb)
+
+
+![낙찰여부확인](https://github.com/user-attachments/assets/05af6d77-8eec-4fb9-bf8d-cbd69a807297)
+![채팅 목록](https://github.com/user-attachments/assets/f1b3c9b8-9558-4600-9cf8-e021d53c438d)
+![1대1채팅 후기](https://github.com/user-attachments/assets/f4243323-3ec6-4cbc-a902-04d8c5bdca98)
