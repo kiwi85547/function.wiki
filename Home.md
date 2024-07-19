@@ -11,3 +11,4 @@ Welcome to the function wiki!
 ![email_login](https://github.com/user-attachments/assets/683a7444-8408-4798-b861-67307ac5953d)
 ![email_signup](https://github.com/user-attachments/assets/1d5381a1-b0b2-48c3-9a6b-ef34ab5cdd9b)
 ![상품](https://github.com/user-attachments/assets/ec9e263c-5f3d-42df-999f-caaa8866ef97)
+![게시판](https://github.com/user-attachments/assets/3bef2ab5-4e48-4a6f-a243-87eb1c9795bb)
