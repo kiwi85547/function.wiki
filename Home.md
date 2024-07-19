@@ -16,4 +16,7 @@ Welcome to the function wiki!
 
 ![낙찰여부확인](https://github.com/user-attachments/assets/05af6d77-8eec-4fb9-bf8d-cbd69a807297)
 ![채팅 목록](https://github.com/user-attachments/assets/f1b3c9b8-9558-4600-9cf8-e021d53c438d)
+
 ![1대1채팅 후기](https://github.com/user-attachments/assets/f4243323-3ec6-4cbc-a902-04d8c5bdca98)
+![후기](https://github.com/user-attachments/assets/2b3d3e26-f41f-4891-926d-3f3826c153e0)
+
